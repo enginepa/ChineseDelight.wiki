@@ -1,7 +1,7 @@
-### 中华乐事 Wiki (v0.3.0)
+### 中餐乐事 Wiki (v0.3.0)
 
 - [首页](Home)
-- [作物与基础食材](Crops-and-Ingredients)
-- [厨具与烹饪指南](Cookware-Guide)
-- [菜肴与盛宴图鉴](Dishes-and-Feasts)
-- [附属兼容与联动](Addon-Compatibility)
+- [农作物与基础食材](Crops-and-Ingredients)
+- [三大中式厨具指南](Cookware-Guide)
+- [全量菜品与 3D 盛宴](Dishes-and-Feasts)
+- [可选附属软联动](Addon-Compatibility)
