@@ -1,4 +1,4 @@
-### 中餐乐事 Wiki (v0.3.0)
+### 中餐乐事 Wiki (v0.3.1)
 
 - [首页](Home)
 - [农作物与基础食材](Crops-and-Ingredients)
